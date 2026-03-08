@@ -7,17 +7,11 @@ Building Product that Matter!
 
 Search me on [Google](https://www.google.com/search?q=who+is+anas+dew)
 
-I build on: Django, ExpressJS, NodeJS, C++, ImGui, Python, Flask, FastAPI, JavaScript, TypeScript, NextJS, ReactJS, Postgres, Clickhouse, MongoDB
-
-_Cannot mention everything here._
+I build on: Django, ExpressJS, NodeJS, C++, ImGui, Python, Flask, FastAPI, JavaScript, TypeScript, NextJS, ReactJS, Postgres, Clickhouse, MongoDB and more...
 
 ## 📊 GitHub Stats
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anas-Dew)
-
-
-## Developer Motivation
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
 
 ---
 ![](https://komarev.com/ghpvc/?username=Anas-Dew)
